@@ -1,0 +1,14 @@
+# Orijinal ders dokumanlari ve kisisel sinav ekran goruntuleri (repo disi birakildi)
+*.pdf
+*.docx
+*.jpeg
+*.jpg
+WhatsApp Image*
+
+# Python ve OS gecici dosyalari
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
